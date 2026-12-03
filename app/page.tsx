@@ -106,7 +106,7 @@ export default function Home() {
               </p>
               <p>
                 Lately that&rsquo;s meant voice and chat agents for county governments with
-                Alltus, and McCarthy&rsquo;s, an AI consulting company I cofounded. Outside of work I&rsquo;m usually making something,
+                Alltus. I also work as chief AI officer at McCarthy&rsquo;s, an AI consulting company. Outside of work I&rsquo;m usually making something,
                 and lately that&rsquo;s been games and a simulation of how societies form. I
                 also paint, mostly by pouring acrylics and seeing what gravity does.
               </p>

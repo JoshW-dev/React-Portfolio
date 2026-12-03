@@ -67,8 +67,8 @@ export default function AboutPage() {
             <p>
               With Alltus, a GovTech company, I build voice and chat agents
               that answer residents&rsquo; questions and run launches with
-              government teams in Texas and California. I also cofounded
-              McCarthy&rsquo;s, an AI consulting and training company.
+              government teams in Texas and California. I also work as chief AI
+              officer at McCarthy&rsquo;s, an AI consulting and training company.
             </p>
             <p>
               My background is in applied mathematics, information theory and

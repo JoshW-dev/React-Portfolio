@@ -109,7 +109,7 @@ const entries: Work[] = [
     },
     links: [{ label: "Open disco.co", href: "https://www.disco.co/" }],
     body: [
-      "Disco is an AI-powered education platform that companies use to run training, either as a business of their own or for their own people. As its GTM engineer, I spent my last two years there taking what I'd learned on factory lines and using it on sales and marketing.",
+      "Disco is an AI-powered education platform that companies use to run training, either as a business of their own or for their own people. I spent three years working with Disco on its GTM, taking what I'd learned on factory lines and using it on sales and marketing.",
       "On a production line you find the bottleneck and work on that, because work anywhere else won't change the output. The same rule picked which AI idea to build first, and AI then did the research and the repetitive work around it.",
       "It took about six months of experiments that went nowhere before we found what worked, so the steps above are the version that stuck.",
       "Before the growth work I built Disco's AI course builder. I also cut its chat agent's response time by 75% and its cost by 58% by running the agent's steps in parallel, and the same automation stack ran lead enrichment and outbound email across more than 80,000 contacts.",

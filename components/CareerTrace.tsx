@@ -57,26 +57,36 @@ export const spans: Span[] = [
       "Cut $300M+ from a hydrogen plant’s capital budget and 35% of downtime on two production lines.",
   },
   {
+    name: "AI engineering and consulting",
+    role: "Startups, government and small business",
+    start: { year: 2023, month: 9 },
+    end: "now",
+    result: "AI products, agents and growth systems built with companies in education, government and consulting.",
+  },
+  {
     name: "Disco",
-    role: "AI growth engineer",
+    role: "AI and GTM engineering",
     start: { year: 2023, month: 9 },
     end: { year: 2026, month: 6 },
     result:
       "Built the AI course builder that helped close enterprise deals. Cut chat response times 75% and cost 58%.",
-  },
-  {
-    name: "Alltus",
-    role: "Senior software engineer, AI",
-    start: { year: 2026, month: 7 },
-    end: "now",
-    result: "Voice agents on lines that take more than 100,000 calls a year.",
+    depth: 1,
   },
   {
     name: "McCarthy\u2019s",
-    role: "Cofounder",
-    start: { year: 2026, month: 10 },
+    role: "Cofounder, formerly Verta Labs",
+    start: { year: 2024, month: 1 },
     end: "now",
     result: "AI consulting and training: audits, custom builds and team training.",
+    depth: 1,
+  },
+  {
+    name: "Alltus",
+    role: "Voice and chat agents",
+    start: { year: 2026, month: 7 },
+    end: "now",
+    result: "Voice agents on lines that take more than 100,000 calls a year.",
+    depth: 1,
   },
 ];
 
@@ -172,8 +182,8 @@ export default function CareerTrace() {
 
       <figcaption className="small muted">
         My degree overlapped with two other roles from 2019 to 2021, and since
-        then I&rsquo;ve moved from engineering consulting into building AI at
-        startups.
+        2023 I&rsquo;ve taken engineering consulting into AI projects with a
+        range of companies.
       </figcaption>
     </figure>
   );

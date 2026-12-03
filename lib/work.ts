@@ -72,7 +72,7 @@ const entries: Work[] = [
     summary: "The AI consulting company I cofounded: audits, custom builds and team training.",
     kind: "Work",
     industry: "Consulting",
-    years: "2026 to now",
+    years: "2024 to now",
     image: {
       src: "/work/mccarthys.webp",
       width: 1000,
@@ -82,7 +82,7 @@ const entries: Work[] = [
     stack: ["Next.js", "TypeScript", "three.js", "Claude"],
     links: [{ label: "Open mccarthys.ai", href: "https://mccarthys.ai/" }],
     body: [
-      "I cofounded McCarthy's, an AI consulting and training company for businesses in Canada and the U.S. Each client starts with a free call, then an audit, a build, training for the team and ongoing support.",
+      "I cofounded McCarthy's, formerly Verta Labs, an AI consulting and training company for businesses in Canada and the U.S. Each client starts with a free call, then an audit, a build, training for the team and ongoing support.",
       "The builds are workflows on the tools and data a business already pays for, like a CRM workflow that wins back past clients and closed leads.",
       "I also built the company's site at mccarthys.ai, with its industry pages, research articles, a readiness check and an intake flow for new clients.",
     ],

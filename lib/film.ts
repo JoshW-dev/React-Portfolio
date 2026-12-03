@@ -156,7 +156,7 @@ export const STOPS: Stop[] = [
     ],
     place: "The same line, as software",
     short: "GTM engineering",
-    text: "Then I moved to software as a GTM engineer and treated sales funnels like this line. At Disco, AI found the bottleneck and enterprise leads doubled in under two months.",
+    text: "Then I took that consulting work into AI and GTM engineering. At Disco, AI found the sales funnel\u2019s bottleneck, and enterprise leads doubled in under two months.",
   },
   {
     still: "/film/06-sf.webp",
@@ -170,7 +170,7 @@ export const STOPS: Stop[] = [
     spots: [{ x: 0.612, y: 0.35, label: "Alltus", href: "/projects/alltus" }],
     place: "San Francisco Bay",
     short: "San Francisco",
-    text: "Now I work at Alltus, which makes AI for local government.",
+    text: "With Alltus, I build AI for local government.",
   },
   {
     still: "/film/07-towns.webp",
@@ -183,7 +183,7 @@ export const STOPS: Stop[] = [
     ],
     place: "Counties across the U.S.",
     short: "Counties",
-    text: "Our agents answer phone lines that take more than 100,000 calls a year, and one deployment helped run elections in North Carolina.",
+    text: "The agents answer phone lines that take more than 100,000 calls a year, and one deployment helped run elections in North Carolina.",
   },
   {
     still: "/film/08-nyc.webp",

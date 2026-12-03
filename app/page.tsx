@@ -12,20 +12,26 @@ const frames: Record<string, string> = Object.fromEntries(
 
 const jobs = [
   {
-    years: "2026 to now",
+    years: "2023 to now",
+    role: "AI engineering and consulting",
+    place: "Startups, government and small business",
+    note: "AI products, agents and growth systems built with companies in education, government and consulting.",
+  },
+  {
+    years: "2024 to now",
     role: "Cofounder",
-    place: "McCarthy\u2019s",
+    place: "McCarthy\u2019s, formerly Verta Labs",
     note: "AI consulting and training: audits, custom builds and team training for businesses in Canada and the U.S.",
   },
   {
     years: "2026 to now",
-    role: "Senior software engineer, AI",
+    role: "Voice and chat agents",
     place: "Alltus",
-    note: "Voice and chat agents that answer residents\u2019 questions, on phone lines that take more than 100,000 calls a year.",
+    note: "Agents that answer residents\u2019 questions, on phone lines that take more than 100,000 calls a year.",
   },
   {
     years: "2023 to 2026",
-    role: "AI growth engineer",
+    role: "AI and GTM engineering",
     place: "Disco",
     note: "Built the AI course builder and the automation behind sales and marketing. Cut chat response times 75% and cost 58%.",
   },
@@ -95,11 +101,12 @@ export default function Home() {
                 I studied computer engineering and applied math at Queen&rsquo;s, and spent my
                 last year there as CTO of a 35-student team building a satellite. After school I
                 worked as an engineering consultant on a hydrogen plant, a ship refit and a
-                couple of factory lines, then moved into AI at Disco, an ed-tech startup.
+                couple of factory lines. Since then I&rsquo;ve taken that work into AI, building
+                projects with companies in education, government and small business.
               </p>
               <p>
-                These days I build voice and chat agents for county governments at Alltus.
-                Outside of work I&rsquo;m usually making something,
+                Lately that&rsquo;s meant voice and chat agents for county governments with
+                Alltus, and McCarthy&rsquo;s, an AI consulting company I cofounded. Outside of work I&rsquo;m usually making something,
                 and lately that&rsquo;s been games and a simulation of how societies form. I
                 also paint, mostly by pouring acrylics and seeing what gravity does.
               </p>

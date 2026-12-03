@@ -49,20 +49,26 @@ export default function AboutPage() {
           <h1 className="title">About me</h1>
           <div className={`prose ${styles.copy}`}>
             <p>
-              I&rsquo;m a customer-facing AI engineer from Toronto. Right now I
-              work at Alltus, a GovTech company, where I build voice and chat agents that answer residents&rsquo; questions and
-              run launches with government teams in Texas and California.
-            </p>
-            <p>
-              Before that I spent almost three years at Disco, an ed-tech
-              startup. The AI course builder I designed there helped close
-              enterprise deals, and I built the automation their sales and
-              marketing teams ran on.
+              I&rsquo;m a customer-facing AI engineer from Toronto, and I build
+              AI projects with companies in education, government and small
+              business.
             </p>
             <p>
               I started out as an engineering consultant on energy and
               manufacturing projects. On a clean hydrogen plant, the design
               sessions I led cut more than $300M from the capital budget.
+            </p>
+            <p>
+              Since 2023 I&rsquo;ve brought that consulting work to AI. At
+              Disco, an ed-tech startup, the AI course builder I designed
+              helped close enterprise deals, and I built the automation their
+              sales and marketing teams ran on.
+            </p>
+            <p>
+              With Alltus, a GovTech company, I build voice and chat agents
+              that answer residents&rsquo; questions and run launches with
+              government teams in Texas and California. I also cofounded
+              McCarthy&rsquo;s, an AI consulting and training company.
             </p>
             <p>
               My background is in applied mathematics, information theory and
@@ -80,7 +86,7 @@ export default function AboutPage() {
             Ten years, as a trace
           </h2>
           <p className={`muted ${styles.how}`}>
-            Each bar is a job or a degree, and bars that overlap ran at the same
+            Each bar is a degree, a role or a project, and bars that overlap ran at the same
             time, the way spans do in a call trace.
           </p>
           <div className={styles.trace}>

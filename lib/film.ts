@@ -149,14 +149,14 @@ export const STOPS: Stop[] = [
     still: "/film/05-twin.webp",
     // The same line as its model, frame for frame, with its lit cartons holding their colour.
     motion: { map: "/film/motion/05-twin.png", conveyor: CONVEYOR },
-    link: { href: "/projects/disco", label: "Open the Disco project" },
+    link: { href: "/projects/mccarthys", label: "Open the McCarthy\u2019s project" },
     spots: [
-      { x: 0.457, y: 0.14, label: "Disco", href: "/projects/disco" },
-      { x: 0.43, y: 0.31, label: "McCarthy\u2019s", href: "/projects/mccarthys" },
+      { x: 0.457, y: 0.14, label: "McCarthy\u2019s", href: "/projects/mccarthys" },
+      { x: 0.43, y: 0.31, label: "GTM engineering at Disco", href: "/projects/disco" },
     ],
     place: "The same line, as software",
-    short: "GTM engineering",
-    text: "Then I took that consulting work into AI and GTM engineering. At Disco, AI found the sales funnel\u2019s bottleneck, and enterprise leads doubled in under two months.",
+    short: "AI engineering",
+    text: "From production lines I moved into AI engineering. I cofounded McCarthy\u2019s, formerly Verta Labs, where we explored AI consulting with companies like Disco.",
   },
   {
     still: "/film/06-sf.webp",
@@ -170,7 +170,7 @@ export const STOPS: Stop[] = [
     spots: [{ x: 0.612, y: 0.35, label: "Alltus", href: "/projects/alltus" }],
     place: "San Francisco Bay",
     short: "San Francisco",
-    text: "With Alltus, I build AI for local government.",
+    text: "Alltus, making AI for local government.",
   },
   {
     still: "/film/07-towns.webp",
@@ -183,7 +183,7 @@ export const STOPS: Stop[] = [
     ],
     place: "Counties across the U.S.",
     short: "Counties",
-    text: "The agents answer phone lines that take more than 100,000 calls a year, and one deployment helped run elections in North Carolina.",
+    text: "Its agents answer phone lines for counties across the U.S.",
   },
   {
     still: "/film/08-nyc.webp",

@@ -19,7 +19,7 @@ const jobs = [
   },
   {
     years: "2024 to now",
-    role: "Cofounder",
+    role: "Chief AI officer",
     place: "McCarthy\u2019s, formerly Verta Labs",
     note: "AI consulting and training: audits, custom builds and team training for businesses in Canada and the U.S.",
   },

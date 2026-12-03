@@ -74,7 +74,7 @@ export const spans: Span[] = [
   },
   {
     name: "McCarthy\u2019s",
-    role: "Cofounder, formerly Verta Labs",
+    role: "Chief AI officer, formerly Verta Labs",
     start: { year: 2024, month: 1 },
     end: "now",
     result: "AI consulting and training: audits, custom builds and team training.",

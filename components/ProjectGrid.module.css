@@ -84,12 +84,6 @@
   text-underline-offset: 0.16em;
 }
 
-.kind {
-  flex: none;
-  font-size: 0.875rem;
-  color: var(--muted);
-}
-
 .summary {
   display: block;
   margin-top: 6px;

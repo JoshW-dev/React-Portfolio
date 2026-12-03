@@ -34,7 +34,6 @@ export default function ProjectGrid({ items, eager = 0 }: { items: Work[]; eager
             </span>
             <span className={styles.line}>
               <span className={styles.name}>{item.title}</span>
-              <span className={styles.kind}>{item.kind}</span>
             </span>
             <span className={styles.summary}>{item.summary}</span>
           </TransitionLink>

@@ -113,7 +113,7 @@ export default async function ProjectPage({ params }: Props) {
   const index = work.findIndex((w) => w.slug === item.slug);
   const next = work[(index + 1) % work.length];
 
-  const facts: { term: string; value: string }[] = [{ term: "Kind", value: item.kind }];
+  const facts: { term: string; value: string }[] = [];
   if (item.industry) facts.push({ term: "Industry", value: item.industry });
   if (item.years) facts.push({ term: "Years", value: item.years });
   if (item.stack?.length) facts.push({ term: "Built with", value: item.stack.join(", ") });
@@ -185,14 +185,16 @@ export default async function ProjectPage({ params }: Props) {
           </div>
 
           <aside className={styles.side}>
-            <dl className={styles.facts}>
-              {facts.map((f) => (
-                <div key={f.term} className={styles.fact}>
-                  <dt className="muted">{f.term}</dt>
-                  <dd>{f.value}</dd>
-                </div>
-              ))}
-            </dl>
+            {facts.length > 0 ? (
+              <dl className={styles.facts}>
+                {facts.map((f) => (
+                  <div key={f.term} className={styles.fact}>
+                    <dt className="muted">{f.term}</dt>
+                    <dd>{f.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            ) : null}
             {item.links.length > 0 ? (
               <div className={styles.actions}>
                 {item.links.map((l, i) => (

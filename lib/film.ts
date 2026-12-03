@@ -150,10 +150,13 @@ export const STOPS: Stop[] = [
     // The same line as its model, frame for frame, with its lit cartons holding their colour.
     motion: { map: "/film/motion/05-twin.png", conveyor: CONVEYOR },
     link: { href: "/projects/disco", label: "Open the Disco project" },
-    spots: [{ x: 0.457, y: 0.14, label: "Disco", href: "/projects/disco" }],
+    spots: [
+      { x: 0.457, y: 0.14, label: "Disco", href: "/projects/disco" },
+      { x: 0.43, y: 0.31, label: "McCarthy\u2019s", href: "/projects/mccarthys" },
+    ],
     place: "The same line, as software",
-    short: "Disco",
-    text: "Then I moved to software, where I treated Disco\u2019s sales funnel like this line. AI found its bottleneck, and enterprise leads doubled in under two months.",
+    short: "GTM engineering",
+    text: "Then I moved to software as a GTM engineer and treated sales funnels like this line. At Disco, AI found the bottleneck and enterprise leads doubled in under two months.",
   },
   {
     still: "/film/06-sf.webp",

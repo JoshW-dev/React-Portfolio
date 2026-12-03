@@ -166,7 +166,7 @@ export const STOPS: Stop[] = [
       frame: "/film/clips/twin-sf-last.webp",
       aspect: 1920 / 1088,
     },
-    link: { href: "/projects/alltus", label: "Open the Alltus project" },
+    link: { href: "/projects/alltus", label: "Open Alltus" },
     spots: [{ x: 0.612, y: 0.35, label: "Alltus", href: "/projects/alltus" }],
     place: "San Francisco Bay",
     short: "San Francisco",
@@ -176,7 +176,7 @@ export const STOPS: Stop[] = [
     still: "/film/07-towns.webp",
     // The moonlit river shimmers and the clouds drift. Nothing on the ground moves.
     motion: { map: "/film/motion/07-towns.png", ripple: 0.0035, twinkle: 0.32, horizon: 0.335, flow: 0.012, period: 12, jitter: 0 },
-    link: { href: "/projects/alltus", label: "Open the Alltus project" },
+    link: { href: "/projects/alltus", label: "Open Alltus" },
     spots: [
       { x: 0.868, y: 0.665, label: "Alltus", href: "/projects/alltus" },
       { x: 0.597, y: 0.582, label: "Crimsonlead", href: "/projects/crimsonlead" },

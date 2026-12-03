@@ -13,7 +13,13 @@ export default function Nav() {
           <ul className={styles.links}>
             {nav.map((item) => (
               <li key={item.href}>
-                <TransitionLink href={item.href}>{item.label}</TransitionLink>
+                {item.href.startsWith("http") ? (
+                  <a href={item.href} target="_blank" rel="noreferrer">
+                    {item.label}
+                  </a>
+                ) : (
+                  <TransitionLink href={item.href}>{item.label}</TransitionLink>
+                )}
               </li>
             ))}
           </ul>

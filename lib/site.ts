@@ -19,4 +19,5 @@ export const nav = [
   { href: "/projects", label: "Projects" },
   { href: "/about", label: "About" },
   { href: "/resume", label: "Resume" },
+  { href: "https://mccarthys.ai/", label: "Company" },
 ] as const;

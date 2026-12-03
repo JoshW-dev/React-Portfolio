@@ -71,6 +71,13 @@ export const spans: Span[] = [
     end: "now",
     result: "Voice agents on lines that take more than 100,000 calls a year.",
   },
+  {
+    name: "McCarthy\u2019s",
+    role: "Cofounder",
+    start: { year: 2026, month: 10 },
+    end: "now",
+    result: "AI consulting and training: audits, custom builds and team training.",
+  },
 ];
 
 const MONTHS = [

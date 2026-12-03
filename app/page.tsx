@@ -13,6 +13,12 @@ const frames: Record<string, string> = Object.fromEntries(
 const jobs = [
   {
     years: "2026 to now",
+    role: "Cofounder",
+    place: "McCarthy\u2019s",
+    note: "AI consulting and training: audits, custom builds and team training for businesses in Canada and the U.S.",
+  },
+  {
+    years: "2026 to now",
     role: "Senior software engineer, AI",
     place: "Alltus",
     note: "Voice and chat agents that answer residents\u2019 questions, on phone lines that take more than 100,000 calls a year.",

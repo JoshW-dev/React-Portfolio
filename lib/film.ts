@@ -156,7 +156,7 @@ export const STOPS: Stop[] = [
     ],
     place: "The same line, as software",
     short: "AI engineering",
-    text: "From production lines I moved into AI engineering. I cofounded McCarthy\u2019s, formerly Verta Labs, where we explored AI consulting with companies like Disco.",
+    text: "From production lines I moved into AI engineering. I cofounded McCarthy\u2019s, formerly Verta Labs, including working on GTM engineering with Disco.",
   },
   {
     still: "/film/06-sf.webp",

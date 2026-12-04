@@ -4,7 +4,7 @@ import styles from "./Footer.module.css";
 export default function Footer() {
   const links = [
     ...(site.email ? [{ label: site.email, href: `mailto:${site.email}` }] : []),
-    { label: "LinkedIn", href: site.links.linkedin },
+    { label: site.company.name, href: site.company.url },
     { label: "GitHub", href: site.links.github },
     { label: "Medium", href: site.links.medium },
   ];
@@ -15,7 +15,7 @@ export default function Footer() {
         <div>
           <h2 className="title">Say hi.</h2>
           <p className={`lede ${styles.note}`}>
-            LinkedIn is the easiest place to reach me, and my code is on GitHub.
+            You can reach me through {site.company.name}, and my code is on GitHub.
           </p>
         </div>
         <ul className={styles.links}>

@@ -1,14 +1,14 @@
 export const site = {
   name: "Josh Wade",
   url: "https://joshwade.site",
-  role: "Customer-facing AI engineer",
+  role: "Co-Founder and Chief AI Officer",
+  company: { name: "McCarthy’s AI", url: "https://mccarthys.ai/" },
   location: "Toronto, Canada",
   description:
-    "Josh Wade is an AI engineer in Toronto. This is his portfolio: products, research, games and art.",
+    "Josh Wade is Co-Founder and Chief AI Officer at McCarthy’s AI, based in Toronto. This is his portfolio: products, research, games and art.",
   // Leave empty to hide the email link in the footer.
   email: "",
   links: {
-    linkedin: "https://www.linkedin.com/in/joshua-f-wade/",
     github: "https://github.com/JoshW-dev",
     medium: "https://medium.com/@wadan",
   },
@@ -17,5 +17,5 @@ export const site = {
 export const nav = [
   { href: "/projects", label: "Projects" },
   { href: "/about", label: "About" },
-  { href: "https://mccarthys.ai/", label: "Company" },
+  { href: site.company.url, label: "Company" },
 ] as const;

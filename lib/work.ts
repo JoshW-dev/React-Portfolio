@@ -68,7 +68,7 @@ const entries: Work[] = [
   },
   {
     slug: "mccarthys",
-    title: "McCarthy's",
+    title: "McCarthy's AI",
     summary: "AI consulting and training: audits, custom builds and team training for businesses.",
     kind: "Work",
     industry: "Consulting",
@@ -81,7 +81,7 @@ const entries: Work[] = [
     },
     links: [{ label: "Open mccarthys.ai", href: "https://mccarthys.ai/" }],
     body: [
-      "McCarthy's, formerly Verta Labs, is an AI consulting and training company for businesses in Canada and the U.S.",
+      "I co-founded McCarthy's AI, formerly Verta Labs, and I'm its Chief AI Officer. It's an AI consulting and training company for businesses in Canada and the U.S.",
       "The team starts each client with a free call, then runs an audit, a build, training for the client's staff and ongoing support.",
       "Its builds are workflows on the tools and data a business already pays for, like a CRM workflow that wins back past clients and closed leads.",
     ],

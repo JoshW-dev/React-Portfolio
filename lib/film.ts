@@ -149,14 +149,14 @@ export const STOPS: Stop[] = [
     still: "/film/05-twin.webp",
     // The same line as its model, frame for frame, with its lit cartons holding their colour.
     motion: { map: "/film/motion/05-twin.png", conveyor: CONVEYOR },
-    link: { href: "/projects/mccarthys", label: "Open the McCarthy\u2019s project" },
+    link: { href: "/projects/mccarthys", label: "Open the McCarthy\u2019s AI project" },
     spots: [
-      { x: 0.457, y: 0.14, label: "McCarthy\u2019s", href: "/projects/mccarthys" },
+      { x: 0.457, y: 0.14, label: "McCarthy\u2019s AI", href: "/projects/mccarthys" },
       { x: 0.43, y: 0.31, label: "GTM engineering at Disco", href: "/projects/disco" },
     ],
     place: "The same line, as software",
     short: "AI engineering",
-    text: "From production lines I moved into AI engineering. I work as chief AI officer at McCarthy\u2019s, formerly Verta Labs, including working on GTM engineering with Disco.",
+    text: "From production lines I moved into AI engineering. Now I\u2019m Co-Founder and Chief AI Officer at McCarthy\u2019s AI, formerly Verta Labs, and that work included GTM engineering with Disco.",
   },
   {
     still: "/film/06-sf.webp",

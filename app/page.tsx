@@ -12,16 +12,16 @@ const frames: Record<string, string> = Object.fromEntries(
 
 const jobs = [
   {
+    years: "2024 to now",
+    role: "Co-Founder and Chief AI Officer",
+    place: "McCarthy\u2019s AI, formerly Verta Labs",
+    note: "AI consulting and training: audits, custom builds and team training for businesses in Canada and the U.S.",
+  },
+  {
     years: "2023 to now",
     role: "AI engineering and consulting",
     place: "Startups, government and small business",
     note: "AI products, agents and growth systems built with companies in education, government and consulting.",
-  },
-  {
-    years: "2024 to now",
-    role: "Chief AI officer",
-    place: "McCarthy\u2019s, formerly Verta Labs",
-    note: "AI consulting and training: audits, custom builds and team training for businesses in Canada and the U.S.",
   },
   {
     years: "2026 to now",
@@ -64,7 +64,7 @@ const jobs = [
 export default function Home() {
   return (
     <>
-      <h1 className="sr">Josh Wade, AI engineer</h1>
+      <h1 className="sr">Josh Wade, Co-Founder and Chief AI Officer at McCarthy&rsquo;s AI</h1>
       <FilmScroll frames={frames} />
 
       <section className={`wrap ${styles.more}`}>
@@ -105,9 +105,9 @@ export default function Home() {
                 projects with companies in education, government and small business.
               </p>
               <p>
-                Lately that&rsquo;s meant voice and chat agents for county governments with
-                Alltus. I also work as chief AI officer at McCarthy&rsquo;s, an AI consulting company. Outside of work I&rsquo;m usually making something,
-                and lately that&rsquo;s been games and a simulation of how societies form. I
+                Today I&rsquo;m Co-Founder and Chief AI Officer at McCarthy&rsquo;s AI, an AI consulting
+                and training company. I also build voice and chat agents for county governments
+                with Alltus. Outside of work I&rsquo;m usually making something, and lately that&rsquo;s been games and a simulation of how societies form. I
                 also paint, mostly by pouring acrylics and seeing what gravity does.
               </p>
             </div>

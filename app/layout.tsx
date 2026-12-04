@@ -19,10 +19,12 @@ const serif = Instrument_Serif({
   display: "swap",
 });
 
+const headline = `${site.name}, ${site.role} at ${site.company.name}`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: `${site.name}, customer-facing AI engineer`,
+    default: headline,
     template: `%s | ${site.name}`,
   },
   description: site.description,
@@ -31,7 +33,7 @@ export const metadata: Metadata = {
     type: "website",
     siteName: site.name,
     url: site.url,
-    title: `${site.name}, customer-facing AI engineer`,
+    title: headline,
     description: site.description,
     locale: "en_CA",
   },
@@ -50,6 +52,7 @@ const person = {
   name: site.name,
   url: site.url,
   jobTitle: site.role,
+  worksFor: { "@type": "Organization", name: site.company.name, url: site.company.url },
   description: site.description,
   address: { "@type": "PostalAddress", addressLocality: "Toronto", addressCountry: "CA" },
   alumniOf: { "@type": "CollegeOrUniversity", name: "Queen's University" },

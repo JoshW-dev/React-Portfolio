@@ -26,9 +26,6 @@ export default function Footer() {
               </a>
             </li>
           ))}
-          <li>
-            <a href={site.resumePdf}>Resume (PDF)</a>
-          </li>
         </ul>
       </div>
       <div className={`wrap ${styles.base}`}>

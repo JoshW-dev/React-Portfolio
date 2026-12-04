@@ -4,10 +4,9 @@ export const site = {
   role: "Customer-facing AI engineer",
   location: "Toronto, Canada",
   description:
-    "Josh Wade is an AI engineer in Toronto. This is his portfolio: products, research, games and art, with his resume.",
+    "Josh Wade is an AI engineer in Toronto. This is his portfolio: products, research, games and art.",
   // Leave empty to hide the email link in the footer.
   email: "",
-  resumePdf: "/WadeJoshua_Resume.pdf",
   links: {
     linkedin: "https://www.linkedin.com/in/joshua-f-wade/",
     github: "https://github.com/JoshW-dev",
@@ -18,6 +17,5 @@ export const site = {
 export const nav = [
   { href: "/projects", label: "Projects" },
   { href: "/about", label: "About" },
-  { href: "/resume", label: "Resume" },
   { href: "https://mccarthys.ai/", label: "Company" },
 ] as const;

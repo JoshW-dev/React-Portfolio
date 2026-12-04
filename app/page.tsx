@@ -121,9 +121,6 @@ export default function Home() {
       <section className="wrap section rule">
         <div className={styles.head}>
           <h2 className="h2">Experience</h2>
-          <Link className="link" href="/resume">
-            Read the resume
-          </Link>
         </div>
         <ol className={styles.jobs}>
           {jobs.map((job) => (

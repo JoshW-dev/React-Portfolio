@@ -114,15 +114,11 @@ export default function AboutPage() {
       <section className="rule section--tight">
         <div className="wrap">
           <p className="lede">
-            The projects behind these bars are on the projects page, and my resume
-            has the same history with exact dates.
+            The projects behind these bars are on the projects page.
           </p>
           <p className={styles.next}>
             <Link className="link" href="/projects">
               See the projects
-            </Link>
-            <Link className="link" href="/resume">
-              Read the resume
             </Link>
           </p>
         </div>
